@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T19:52:49.371Z",
+  "generatedAt": "2026-12-26T00:04:10.062Z",
   "total": 46,
   "entries": [
     {
@@ -37,7 +37,7 @@
       "ownerAvatar": "https://avatars.githubusercontent.com/u/70144849?v=4",
       "description": "为 Codex 会话压缩或移除较早的历史图片，减少本地 rollout 文件体积与后续请求负担",
       "stars": 2,
-      "downloads": 231,
+      "downloads": 234,
       "license": "AGPL-3.0",
       "defaultBranch": "main",
       "pushedAt": "2026-12-21T03:46:05Z",
@@ -69,7 +69,7 @@
       "ownerAvatar": "https://avatars.githubusercontent.com/u/57294511?v=4",
       "description": "点击上下文圆环，即可调整当前会话中所选模型的上下文窗口，或恢复模型的默认值。",
       "stars": 2,
-      "downloads": 522,
+      "downloads": 525,
       "license": "AGPL-3.0",
       "defaultBranch": "main",
       "pushedAt": "2026-12-17T08:06:02Z",
@@ -99,7 +99,7 @@
       "ownerAvatar": "https://avatars.githubusercontent.com/u/82796031?v=4",
       "description": "在 oil-codex-title 详情页管理独立命名模型，支持沿用当前聊天或独立 Responses 服务商，自动适配思考程度。",
       "stars": 1,
-      "downloads": 42,
+      "downloads": 43,
       "license": "MIT",
       "defaultBranch": "main",
       "pushedAt": "2026-12-05T06:36:48Z",
@@ -126,7 +126,7 @@
       "ownerAvatar": "https://avatars.githubusercontent.com/u/54494427?v=4",
       "description": "在 Codex++ 输入栏下方实时显示吞吐速度（tok/s）、缓存命中率与累计消耗量，悬停可查看工具耗时、上下文占用、单次调用柱状图、TOP 3 消耗及多时段统计。",
       "stars": 1,
-      "downloads": 857,
+      "downloads": 860,
       "license": "MIT",
       "defaultBranch": "main",
       "pushedAt": "2026-11-18T01:07:13Z",
@@ -186,7 +186,7 @@
       "ownerAvatar": "https://avatars.githubusercontent.com/u/259767237?v=4",
       "description": "把 DSH 像素外观主题迁移到 Codex：像素动画、响应光晕、静态背景、内容引导主题与界面材质。",
       "stars": 1,
-      "downloads": 13,
+      "downloads": 15,
       "license": "MIT",
       "defaultBranch": "main",
       "pushedAt": "2026-12-25T15:49:24Z",
@@ -328,6 +328,33 @@
       "lowQuality": false
     },
     {
+      "repo": "sueenthear/codexpp-usage-statusline",
+      "url": "https://github.com/sueenthear/codexpp-usage-statusline",
+      "owner": "sueenthear",
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/164591949?v=4",
+      "description": "在输入框下方显示解码速度、缓存命中率、Token 用量和上下文占用，提供 DSH 风格的紧凑明细浮层。数据来自本机 Codex 会话与请求记录，不改变请求内容。",
+      "stars": 1,
+      "downloads": 307,
+      "license": "AGPL-3.0",
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-04T13:55:21Z",
+      "id": "usage-statusline",
+      "name": "用量状态栏",
+      "version": "1.4.1",
+      "author": "sueenthear",
+      "homepage": "",
+      "icon": "",
+      "preview": "",
+      "screenshots": [],
+      "keywords": [],
+      "safetyProfile": {
+        "level": "elevated",
+        "label": "高权限",
+        "summary": "含后台进程、钩子、MCP 或模型请求改写能力，请确认信任作者后再安装"
+      },
+      "lowQuality": false
+    },
+    {
       "repo": "130040167/codexpp-usage-ledger",
       "url": "https://github.com/130040167/codexpp-usage-ledger",
       "owner": "130040167",
@@ -355,33 +382,6 @@
         "level": "readonly",
         "label": "只读本地",
         "summary": "仅在界面运行并读取 Codex++ 白名单本地只读数据，不改写请求或启动后台进程"
-      },
-      "lowQuality": false
-    },
-    {
-      "repo": "sueenthear/codexpp-usage-statusline",
-      "url": "https://github.com/sueenthear/codexpp-usage-statusline",
-      "owner": "sueenthear",
-      "ownerAvatar": "https://avatars.githubusercontent.com/u/164591949?v=4",
-      "description": "在输入框下方显示解码速度、缓存命中率、Token 用量和上下文占用，提供 DSH 风格的紧凑明细浮层。数据来自本机 Codex 会话与请求记录，不改变请求内容。",
-      "stars": 1,
-      "downloads": 305,
-      "license": "AGPL-3.0",
-      "defaultBranch": "main",
-      "pushedAt": "2026-12-04T13:55:21Z",
-      "id": "usage-statusline",
-      "name": "用量状态栏",
-      "version": "1.4.1",
-      "author": "sueenthear",
-      "homepage": "",
-      "icon": "",
-      "preview": "",
-      "screenshots": [],
-      "keywords": [],
-      "safetyProfile": {
-        "level": "elevated",
-        "label": "高权限",
-        "summary": "含后台进程、钩子、MCP 或模型请求改写能力，请确认信任作者后再安装"
       },
       "lowQuality": false
     },
@@ -636,7 +636,7 @@
       "ownerAvatar": "https://avatars.githubusercontent.com/u/237402563?v=4",
       "description": "当左侧目录里的会话正在运行时，让会话标题显示彩虹渐变并持续流动；会话结束后自动恢复。",
       "stars": 0,
-      "downloads": 597,
+      "downloads": 598,
       "license": "MIT",
       "defaultBranch": "main",
       "pushedAt": "2026-12-11T18:18:49Z",
@@ -665,7 +665,7 @@
       "ownerAvatar": "https://avatars.githubusercontent.com/u/63693262?v=4",
       "description": "从 AI 回复操作栏预览、复制或保存 PNG 长图。",
       "stars": 0,
-      "downloads": 31,
+      "downloads": 32,
       "license": "",
       "defaultBranch": "main",
       "pushedAt": "2026-12-16T04:52:03Z",
@@ -719,7 +719,7 @@
       "ownerAvatar": "https://avatars.githubusercontent.com/u/125560131?v=4",
       "description": "在输入框旁为当前对话和模型切换默认窗口与 872K。保留其他对话的设置，支持一键恢复默认。",
       "stars": 0,
-      "downloads": 6,
+      "downloads": 7,
       "license": "MIT",
       "defaultBranch": "main",
       "pushedAt": "2026-12-22T07:05:15Z",
@@ -1214,7 +1214,7 @@
       "ownerAvatar": "https://avatars.githubusercontent.com/u/75117068?v=4",
       "description": "在 Claude Desktop 输入框上方显示空闲/生成中状态胶囊，下方显示输出速度、Token 用量与缓存命中、总耗时/轮数与上下文占用；上下文窗口按模型自动识别（读取 Codex++ 请求日志与 Claude 会话记录）。",
       "stars": 0,
-      "downloads": 2,
+      "downloads": 3,
       "license": "MIT",
       "defaultBranch": "main",
       "pushedAt": "2026-12-25T16:04:05Z",
@@ -1243,36 +1243,6 @@
         "用量",
         "状态栏"
       ],
-      "safetyProfile": {
-        "level": "elevated",
-        "label": "高权限",
-        "summary": "含后台进程、钩子、MCP 或模型请求改写能力，请确认信任作者后再安装"
-      },
-      "lowQuality": false
-    },
-    {
-      "repo": "130040167/codexpp-usage-statusline-remix",
-      "url": "https://github.com/130040167/codexpp-usage-statusline-remix",
-      "owner": "130040167",
-      "ownerAvatar": "https://avatars.githubusercontent.com/u/57294511?v=4",
-      "description": "在输入框旁查看请求进度、输出速度、Token 用量与缓存命中，按会话调节上下文和提前压缩阈值。底部栏、请求状态栏可独立显示。基于 sueenthear/codexpp-usage-statusline 二创。",
-      "stars": 0,
-      "downloads": 238,
-      "license": "AGPL-3.0",
-      "defaultBranch": "main",
-      "pushedAt": "2026-12-22T15:05:16Z",
-      "id": "usage-statusline-remix",
-      "name": "用量状态栏 Pro",
-      "version": "0.3.1",
-      "author": "130040167",
-      "homepage": "",
-      "icon": "https://raw.githubusercontent.com/130040167/codexpp-usage-statusline-remix/main/assets/icon.png",
-      "preview": "https://raw.githubusercontent.com/130040167/codexpp-usage-statusline-remix/main/assets/preview.png",
-      "screenshots": [
-        "https://raw.githubusercontent.com/130040167/codexpp-usage-statusline-remix/main/assets/preview.png",
-        "https://raw.githubusercontent.com/130040167/codexpp-usage-statusline-remix/main/assets/details.png"
-      ],
-      "keywords": [],
       "safetyProfile": {
         "level": "elevated",
         "label": "高权限",
@@ -1360,6 +1330,36 @@
         "level": "appearance",
         "label": "仅改外观",
         "summary": "仅在界面运行脚本或样式，不启动后台、不接管模型请求、不调用本地接口"
+      },
+      "lowQuality": false
+    },
+    {
+      "repo": "130040167/codexpp-usage-statusline-remix",
+      "url": "https://github.com/130040167/codexpp-usage-statusline-remix",
+      "owner": "130040167",
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/57294511?v=4",
+      "description": "在输入框旁查看请求进度、输出速度、Token 用量与缓存命中，按会话调节上下文和提前压缩阈值。底部栏、请求状态栏可独立显示。基于 sueenthear/codexpp-usage-statusline 二创。",
+      "stars": 0,
+      "downloads": 239,
+      "license": "AGPL-3.0",
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-22T15:05:16Z",
+      "id": "usage-statusline-remix",
+      "name": "用量状态栏 Pro",
+      "version": "0.3.1",
+      "author": "130040167",
+      "homepage": "",
+      "icon": "https://raw.githubusercontent.com/130040167/codexpp-usage-statusline-remix/main/assets/icon.png",
+      "preview": "https://raw.githubusercontent.com/130040167/codexpp-usage-statusline-remix/main/assets/preview.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/130040167/codexpp-usage-statusline-remix/main/assets/preview.png",
+        "https://raw.githubusercontent.com/130040167/codexpp-usage-statusline-remix/main/assets/details.png"
+      ],
+      "keywords": [],
+      "safetyProfile": {
+        "level": "elevated",
+        "label": "高权限",
+        "summary": "含后台进程、钩子、MCP 或模型请求改写能力，请确认信任作者后再安装"
       },
       "lowQuality": false
     }
